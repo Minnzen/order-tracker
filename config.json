@@ -1,0 +1,28 @@
+{
+  "hydromancer": {
+    "restApiUrl": "https://api.hydromancer.xyz",
+    "wsUrl": "wss://api.hydromancer.xyz/ws",
+    "apiToken": ""
+  },
+  "builder": {
+    "code": "0x9b12E858dA780a96876E3018780CF0D83359b0bb",
+    "name": "OneKey Builder"
+  },
+  "storage": {
+    "default": "json",
+    "sqlite": {
+      "path": "./storage/orders.db"
+    },
+    "json": {
+      "path": "./storage"
+    }
+  },
+  "output": {
+    "path": "./output"
+  },
+  "monitor": {
+    "reconnectInterval": 5000,
+    "pingInterval": 30000
+  }
+}
+

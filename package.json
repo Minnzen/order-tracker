@@ -1,0 +1,37 @@
+{
+  "name": "hydromancer-order-tracker",
+  "version": "1.0.0",
+  "description": "Hydromancer order tracking and builder fee statistics system",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch",
+    "commission": "tsx src/commission.ts",
+    "monitor": "tsx src/monitor.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "hydromancer",
+    "order-tracker",
+    "websocket",
+    "commission"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.16.0",
+    "better-sqlite3": "^9.2.2",
+    "dayjs": "^1.11.10",
+    "commander": "^11.1.0",
+    "axios": "^1.6.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.6",
+    "@types/ws": "^8.5.10",
+    "@types/better-sqlite3": "^7.6.8",
+    "tsx": "^4.7.0"
+  }
+}
+
